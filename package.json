@@ -1,0 +1,20 @@
+{
+  "name": "navegador-limpio-webos",
+  "version": "1.0.1",
+  "private": true,
+  "description": "App para LG webOS que abre siempre una página fija y bloquea anuncios y ventanas emergentes.",
+  "scripts": {
+    "build": "node build.js",
+    "probar": "node build.js --sin-paquete && node test/prueba.js",
+    "instalar": "ares-install --device tele dist/com.navegadorlimpio.tv_1.0.1_all.ipk",
+    "abrir": "ares-launch --device tele com.navegadorlimpio.tv",
+    "inspeccionar": "ares-inspect --device tele --app com.navegadorlimpio.tv --open",
+    "desinstalar": "ares-install --device tele --remove com.navegadorlimpio.tv"
+  },
+  "devDependencies": {
+    "@webos-tools/cli": "3.2.6",
+    "acorn": "8.14.0",
+    "jsdom": "24.1.3"
+  },
+  "license": "MIT"
+}

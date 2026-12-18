@@ -1,0 +1,9 @@
+{
+  "_ayuda": "Edita este archivo y vuelve a correr: npm run build. Lee README.md para cada campo.",
+  "urlInicio": "https://cuevanapro.org/",
+  "modoEstricto": false,
+  "dominiosPermitidos": [],
+  "dominiosBloqueados": [],
+  "patronesUrl": [],
+  "selectoresOcultar": []
+}

@@ -1,0 +1,28 @@
+{
+  "_nota": "Lista base. Tus propias reglas van en config.json, no aquí.",
+  "dominios": [
+    "doubleclick.net", "googlesyndication.com", "googleadservices.com", "adservice.google.com",
+    "google-analytics.com", "amazon-adsystem.com", "adnxs.com", "criteo.com", "criteo.net",
+    "pubmatic.com", "rubiconproject.com", "openx.net", "scorecardresearch.com", "quantserve.com",
+    "taboola.com", "outbrain.com", "revcontent.com", "mgid.com", "adskeeper.co.uk",
+    "popads.net", "popcash.net", "propellerads.com", "onclickads.net",
+    "adsterra.com", "highperformanceformat.com", "exoclick.com", "exosrv.com",
+    "juicyads.com", "trafficjunky.net", "adcash.com", "hilltopads.net", "hilltopads.com",
+    "clickadu.com", "a-ads.com", "bidvertiser.com", "zedo.com", "histats.com",
+    "mc.yandex.ru", "onesignal.com"
+  ],
+  "patronesUrl": [
+    "popunder",
+    "/afu\\.php",
+    "[?&]zoneid="
+  ],
+  "selectores": [
+    "ins.adsbygoogle",
+    "[id^='google_ads']",
+    "[id^='div-gpt-ad']",
+    "iframe[src*='doubleclick']",
+    "iframe[src*='googlesyndication']",
+    "[class*='adsbox']",
+    ".ad-banner", "#ad-banner", ".banner-ads", ".publicidad", "#publicidad"
+  ]
+}

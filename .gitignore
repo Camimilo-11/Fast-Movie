@@ -1,0 +1,13 @@
+# Herramientas que instala "npm install" (se vuelven a instalar con ese comando)
+node_modules/
+npm-debug.log*
+
+# Archivos del sistema y del editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Ojo: dist/ NO se ignora. La IPK se sube al repo para poder instalarla
+# sin compilar nada.

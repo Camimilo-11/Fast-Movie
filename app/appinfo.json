@@ -1,0 +1,13 @@
+{
+  "id": "com.navegadorlimpio.tv",
+  "version": "1.0.1",
+  "vendor": "Proyecto personal",
+  "type": "web",
+  "main": "index.html",
+  "title": "Navegador limpio",
+  "appDescription": "Abre tu página fija sin anuncios",
+  "icon": "icon.png",
+  "largeIcon": "largeIcon.png",
+  "iconColor": "#14213d",
+  "resolution": "1920x1080"
+}

@@ -1,0 +1,17 @@
+html, body { margin: 0; height: 100%; background: #0b1020; color: #f1f3f8; font-family: sans-serif; }
+.pantalla { height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+.oculto { display: none; }
+h1 { font-size: 64px; margin: 0 0 40px; }
+p { font-size: 30px; margin: 12px 0; }
+#destino { color: #9fb3d9; word-break: break-all; max-width: 1400px; text-align: center; }
+.pista { color: #8a93a8; font-size: 26px; margin-top: 50px; max-width: 1300px; text-align: center; }
+.rojo { color: #ff5a5a; font-weight: bold; }
+.verde { color: #5ad97a; font-weight: bold; }
+.azul { color: #5aa0ff; font-weight: bold; }
+.opcion { width: 760px; font-size: 34px; padding: 22px; margin: 12px 0; border: 4px solid #2a3556;
+  border-radius: 14px; background: #151d36; color: #f1f3f8; }
+.opcion:focus, .opcion.activo { border-color: #ffcc33; background: #22305a; outline: none; }
+#campo-url { width: 1100px; font-size: 36px; padding: 20px; border-radius: 12px; border: 4px solid #2a3556;
+  background: #fff; color: #111; margin-bottom: 20px; }
+#campo-url:focus { border-color: #ffcc33; outline: none; }
+.error { color: #ff7b7b; min-height: 40px; }

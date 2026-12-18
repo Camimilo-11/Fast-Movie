@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Navegador limpio</title>
+  <link rel="stylesheet" href="estilos.css">
+  <script src="config.js"></script>
+</head>
+<body>
+  <main id="abriendo" class="pantalla">
+    <h1>Navegador limpio</h1>
+    <p id="destino"></p>
+    <p class="pista">Pulsa el botón <span class="rojo">rojo</span> ahora para cambiar la dirección.</p>
+  </main>
+
+  <main id="menu" class="pantalla oculto">
+    <h1>Navegador limpio</h1>
+    <button class="opcion" data-accion="abrir">Abrir mi página</button>
+    <button class="opcion" data-accion="cambiar">Cambiar la dirección</button>
+    <button class="opcion" data-accion="salir">Salir</button>
+    <p class="pista">Dentro de la página: <span class="rojo">rojo</span> vuelve aquí,
+      <span class="verde">verde</span> recarga, <span class="azul">azul</span> muestra cuántos anuncios se bloquearon.</p>
+  </main>
+
+  <main id="ajustes" class="pantalla oculto">
+    <h1>¿Qué dirección abro siempre?</h1>
+    <input id="campo-url" type="url" placeholder="https://..." autocomplete="off" spellcheck="false">
+    <p id="error" class="error"></p>
+    <button class="opcion" data-accion="guardar">Guardar y abrir</button>
+    <button class="opcion" data-accion="volver">Volver</button>
+  </main>
+
+  <script src="launcher.js"></script>
+</body>
+</html>
